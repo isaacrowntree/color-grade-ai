@@ -172,6 +172,7 @@ ruby test_luts.rb --generate-reference
 
 ## Related Projects
 
+- [Siftshot](https://github.com/isaacrowntree/siftshot): photo and clip library, culling and raw develop for the same cameras; it files the clips these LUTs grade and runs tools like this one on them.
 - [ButterCut](https://github.com/barefootford/buttercut) — AI-powered video editing timelines for FCP, Premiere, and Resolve.
 
 ## License
